@@ -1,0 +1,43 @@
+{
+  "name": "Investment",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Nome do investimento"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "fixed_income",
+        "variable_income",
+        "crypto",
+        "other"
+      ],
+      "default": "fixed_income"
+    },
+    "invested_amount": {
+      "type": "number",
+      "default": 0
+    },
+    "current_amount": {
+      "type": "number",
+      "default": 0
+    },
+    "application_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "institution": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "name",
+    "invested_amount",
+    "application_date"
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "name": "HouseExpense",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Nome da despesa"
+    },
+    "amount": {
+      "type": "number",
+      "description": "Valor"
+    },
+    "due_day": {
+      "type": "number",
+      "description": "Dia de vencimento"
+    },
+    "category_id": {
+      "type": "string",
+      "description": "ID da categoria"
+    },
+    "responsible": {
+      "type": "string",
+      "enum": [
+        "me",
+        "user_a",
+        "user_b",
+        "split"
+      ],
+      "default": "me"
+    },
+    "expense_type": {
+      "type": "string",
+      "enum": [
+        "fixed",
+        "variable"
+      ],
+      "default": "fixed",
+      "description": "Fixa ou vari\u00e1vel"
+    },
+    "split_percent_a": {
+      "type": "number",
+      "default": 50,
+      "description": "Percentual do parceiro(a)"
+    },
+    "split_percent_b": {
+      "type": "number",
+      "default": 50,
+      "description": "Percentual do usu\u00e1rio principal"
+    },
+    "custom_split": {
+      "type": "boolean",
+      "default": false
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "to_pay",
+        "paid",
+        "overdue",
+        "partial",
+        "scheduled"
+      ],
+      "default": "pending"
+    },
+    "is_recurring": {
+      "type": "boolean",
+      "default": true
+    },
+    "month": {
+      "type": "string",
+      "description": "M\u00eas refer\u00eancia (YYYY-MM)"
+    },
+    "paid_amount": {
+      "type": "number",
+      "default": 0
+    },
+    "paid_date": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "required": [
+    "name",
+    "amount",
+    "due_day"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Bank",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Nome do banco"
+    },
+    "balance": {
+      "type": "number",
+      "default": 0,
+      "description": "Saldo atual"
+    },
+    "color": {
+      "type": "string",
+      "default": "blue-500",
+      "description": "Cor do banco"
+    },
+    "icon": {
+      "type": "string",
+      "default": "building",
+      "description": "\u00cdcone"
+    }
+  },
+  "required": [
+    "name"
+  ]
+}

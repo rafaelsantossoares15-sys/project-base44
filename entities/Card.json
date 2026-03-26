@@ -1,0 +1,40 @@
+{
+  "name": "Card",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Nome do cart\u00e3o"
+    },
+    "bank_id": {
+      "type": "string",
+      "description": "ID do banco emissor"
+    },
+    "total_limit": {
+      "type": "number",
+      "default": 0,
+      "description": "Limite total"
+    },
+    "used_limit": {
+      "type": "number",
+      "default": 0,
+      "description": "Limite usado"
+    },
+    "closing_day": {
+      "type": "number",
+      "description": "Dia de fechamento"
+    },
+    "due_day": {
+      "type": "number",
+      "description": "Dia de vencimento"
+    },
+    "color": {
+      "type": "string",
+      "default": "indigo-500"
+    }
+  },
+  "required": [
+    "name",
+    "total_limit"
+  ]
+}

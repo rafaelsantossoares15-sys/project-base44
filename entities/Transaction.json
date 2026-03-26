@@ -1,0 +1,89 @@
+{
+  "name": "Transaction",
+  "type": "object",
+  "properties": {
+    "type": {
+      "type": "string",
+      "enum": [
+        "income",
+        "expense"
+      ],
+      "description": "Tipo"
+    },
+    "amount": {
+      "type": "number",
+      "description": "Valor"
+    },
+    "description": {
+      "type": "string",
+      "description": "Descri\u00e7\u00e3o"
+    },
+    "category_id": {
+      "type": "string",
+      "description": "ID da categoria"
+    },
+    "bank_id": {
+      "type": "string",
+      "description": "ID do banco"
+    },
+    "card_id": {
+      "type": "string",
+      "description": "ID do cart\u00e3o (se cr\u00e9dito)"
+    },
+    "payment_method": {
+      "type": "string",
+      "enum": [
+        "debit",
+        "credit",
+        "pix",
+        "cash",
+        "transfer"
+      ],
+      "description": "Forma de pagamento"
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "description": "Data da transa\u00e7\u00e3o"
+    },
+    "is_installment": {
+      "type": "boolean",
+      "default": false
+    },
+    "installment_total": {
+      "type": "number",
+      "description": "Total de parcelas"
+    },
+    "installment_current": {
+      "type": "number",
+      "description": "Parcela atual"
+    },
+    "installment_group_id": {
+      "type": "string",
+      "description": "ID do grupo de parcelas"
+    },
+    "is_joint": {
+      "type": "boolean",
+      "default": false,
+      "description": "Transa\u00e7\u00e3o conjunta"
+    },
+    "is_recurring": {
+      "type": "boolean",
+      "default": false
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "completed",
+        "pending",
+        "scheduled"
+      ],
+      "default": "completed"
+    }
+  },
+  "required": [
+    "type",
+    "amount",
+    "date"
+  ]
+}

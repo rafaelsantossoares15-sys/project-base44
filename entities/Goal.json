@@ -1,0 +1,54 @@
+{
+  "name": "Goal",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "target_amount": {
+      "type": "number",
+      "default": 0
+    },
+    "current_amount": {
+      "type": "number",
+      "default": 0
+    },
+    "deadline": {
+      "type": "string",
+      "format": "date"
+    },
+    "icon": {
+      "type": "string",
+      "default": "target"
+    },
+    "color": {
+      "type": "string",
+      "default": "blue-500"
+    },
+    "is_joint": {
+      "type": "boolean",
+      "default": false
+    },
+    "contribution_a": {
+      "type": "number",
+      "default": 0
+    },
+    "contribution_b": {
+      "type": "number",
+      "default": 0
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "completed",
+        "paused"
+      ],
+      "default": "active"
+    }
+  },
+  "required": [
+    "name",
+    "target_amount"
+  ]
+}
